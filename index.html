@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neovim Practice</title>
+  <style>
+    /* Practice: ciw, caw, ci", ca" */
+    body {
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background-color: #1a1a2e;
+      color: #eaeaea;
+      margin: 0;
+      padding: 20px;
+    }
+
+    /* Practice: dd, yy, p, P */
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 40px;
+      border-radius: 8px;
+      background-color: #16213e;
+    }
+
+    /* Practice: f, F, t, T */
+    h1 {
+      color: #e94560;
+      font-size: 2.5rem;
+      text-align: center;
+    }
+
+    /* Practice: %, [[, ]] */
+    .card {
+      background: #0f3460;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 15px 0;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Practice: w, b, e, ge */
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #e94560;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #ff6b6b;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Practice: cit, cat, dit, dat -->
+  <div class="container">
+    <h1>Neovim Keystroke Practice</h1>
+
+    <!-- Practice: va{, vi{, va(, vi( -->
+    <div class="card">
+      <h2>Motion Commands</h2>
+      <p>Practice moving around with h, j, k, l</p>
+      <p>Word motions: w, W, b, B, e, E</p>
+      <p>Line motions: 0, ^, $, g_</p>
+      <ul>
+        <li>gg - Go to first line</li>
+        <li>G - Go to last line</li>
+        <li>{ } - Paragraph navigation</li>
+        <li>Ctrl-d, Ctrl-u - Half page scroll</li>
+      </ul>
+    </div>
+
+    <!-- Practice: O, o, A, I -->
+    <div class="card">
+      <h2>Editing Commands</h2>
+      <p>Insert mode: i, I, a, A, o, O</p>
+      <p>Delete: x, X, dd, D, dw, diw</p>
+      <p>Change: c, C, cc, cw, ciw</p>
+      <ul>
+        <li>r - Replace single character</li>
+        <li>R - Replace mode</li>
+        <li>s - Substitute character</li>
+        <li>S - Substitute line</li>
+      </ul>
+    </div>
+
+    <!-- Practice: /, ?, n, N, *, # -->
+    <div class="card">
+      <h2>Search & Replace</h2>
+      <p>Search forward: /pattern</p>
+      <p>Search backward: ?pattern</p>
+      <p>Replace: :%s/old/new/g</p>
+      <p>Replace with confirm: :%s/old/new/gc</p>
+    </div>
+
+    <button class="btn" id="practiceBtn">Start Practice</button>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+
+</html>
