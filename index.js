@@ -1,17 +1,8 @@
 // Neovim Keystroke Practice - JavaScript File
-// Practice: gcc (comment), gc (comment motion)
-
-// ============================================
-// Practice: ciw, caw, ci", ci', ci`
-// ============================================
 
 const appName = "Neovim Practice";
 const version = '1.0.0';
 const author = `Vim Master`;
-
-// ============================================
-// Practice: ci(, ci[, ci{, ca(, ca[, ca{
-// ============================================
 
 function calculateSum(numbers) {
   return numbers.reduce((acc, num) => acc + num, 0);
@@ -24,10 +15,6 @@ function filterEven(arr) {
 const data = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];
 const evenNumbers = filterEven(data);
 const total = calculateSum(evenNumbers);
-
-// ============================================
-// Practice: %, [[, ]], [{, ]}
-// ============================================
 
 class VimPractice {
   constructor(name) {
@@ -58,10 +45,6 @@ class VimPractice {
   }
 }
 
-// ============================================
-// Practice: f, F, t, T, ; ,
-// ============================================
-
 const motionCommands = {
   h: "move left",
   j: "move down",
@@ -78,10 +61,6 @@ const motionCommands = {
   G: "file end",
 };
 
-// ============================================
-// Practice: yy, dd, p, P, y$, d$
-// ============================================
-
 const editCommands = [
   { key: "i", action: "insert before cursor" },
   { key: "a", action: "insert after cursor" },
@@ -97,10 +76,6 @@ const editCommands = [
   { key: "u", action: "undo" },
   { key: "Ctrl-r", action: "redo" },
 ];
-
-// ============================================
-// Practice: va", vi", va', vi', va`, vi`
-// ============================================
 
 function displayMessage(type, message) {
   const prefix = type === "error" ? "[ERROR]" : "[INFO]";
@@ -120,10 +95,6 @@ function validateInput(input) {
   return true;
 }
 
-// ============================================
-// Practice: zz, zt, zb (scroll positioning)
-// ============================================
-
 const practiceExercises = [
   "Delete this entire line with dd",
   "Change the word 'entire' to 'whole' with ciw",
@@ -136,10 +107,6 @@ const practiceExercises = [
   "Indent this line with >>",
   "Outdent this line with <<",
 ];
-
-// ============================================
-// DOM Interaction (Practice with real code)
-// ============================================
 
 document.addEventListener("DOMContentLoaded", () => {
   const btn = document.getElementById("practiceBtn");
@@ -155,9 +122,5 @@ document.addEventListener("DOMContentLoaded", () => {
   console.log("Commands to practice:", Object.keys(motionCommands).length);
   console.log("Exercises available:", practiceExercises.length);
 });
-
-// ============================================
-// Export for module usage
-// ============================================
 
 export { VimPractice, motionCommands, editCommands, practiceExercises };
